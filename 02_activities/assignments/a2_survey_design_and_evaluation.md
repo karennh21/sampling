@@ -54,7 +54,7 @@ Describe your target population, sampling frame, sampling units, and observation
 write your answer here...
 ```
 The target population is all entry and lower-level positions across all departments in this tech company who are currently employed or who have recently left the company. These employees are the target population because they are directly affected by and contributing to the high turnover rate at the company. 
-The sampling frame is the company's Human Resources records, including employee databases that list all current entry and lower-level employees and employees that have had recent departments (within the last year). This frame provides an accessible list from which individuals can be selected for the study to determine employee satisfaction and reasons for turnover across departments. 
+The sampling frame is the company's Human Resources records, including employee databases that list all current entry and lower-level employees and employees that have had recent departures (within the last year). This frame provides an accessible list from which individuals can be selected for the study to determine employee satisfaction and reasons for turnover across departments. 
 
 The sampling units are individual employees listed in the Human Resources records/database who meet the criteria of being in entery or lower level roles in any department in the company. Each employee who meets the criteria represents one unit that can be selected into the sample. 
 
@@ -84,7 +84,7 @@ Your 5-10 question survey:
 - Human Resources
 - Other (please specify) 
 
-2. How many years have your worked in the department? 
+2. How many years have you worked in the department? 
 - Less than 6 months
 - 6-12 months 
 - 1-2 years 
@@ -125,7 +125,7 @@ Identify and describe survey features:
 write your answer here
 ```
 
-1. Sample type: The survey uses a probability sample from a stratified cross-sectional design. The stratificatioin was completed at the province/census metropolitan area (CMA) level. used are primarily by province and metropolitan areas. Rejective sampling was also used (volunteers vs. non-volunteers), sub-sampling was completed for respondents who were not volunteers. 
+1. Sample type: The survey uses a probability sample from a stratified cross-sectional design. The stratification was completed at the province/census metropolitan area (CMA) level. Rejective sampling was also used (volunteers vs. non-volunteers), sub-sampling was completed for respondents who were not volunteers. 
 
 2. Sample size: Approximately 50 000 units was used. Among the 50 000 units, about 40 000 were selected and mailed an invitation letter to complete the electronic questioinnaire. The expected completion number was 24 000 questionnaires. 
 
